@@ -3,7 +3,8 @@
 @tailwind utilities;
 
 :root {
-  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  --font-sans: var(--font-pretendard), -apple-system, BlinkMacSystemFont,
+    "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
 }
 
 html {
@@ -11,6 +12,7 @@ html {
 }
 
 body {
+  font-family: var(--font-sans);
   background-color: #fafaf9;
   color: #111111;
 }

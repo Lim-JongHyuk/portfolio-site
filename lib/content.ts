@@ -22,7 +22,15 @@ export type ProjectMeta = {
   order: number;
 };
 
-export type ProjectData = ProjectMeta & { contentHtml: string };
+export type ProjectSection = {
+  image?: string;
+  bodyHtml: string;
+};
+
+export type ProjectData = ProjectMeta & {
+  contentHtml: string;
+  sections: ProjectSection[];
+};
 
 export type ArticleMeta = {
   slug: string;
@@ -76,14 +84,33 @@ export function getAllProjects(): ProjectMeta[] {
     .sort((a, b) => a.order - b.order || Number(b.year) - Number(a.year));
 }
 
+async function markdownToHtml(markdown: string): Promise<string> {
+  if (!markdown || !markdown.trim()) return "";
+  const processed = await remark().use(html).process(markdown);
+  return processed.toString();
+}
+
 export async function getProjectBySlug(slug: string): Promise<ProjectData | null> {
   const all = readMarkdownFiles("project");
   const entry = all.find((item) => item.slug === slug);
   if (!entry) return null;
-  const processed = await remark().use(html).process(entry.content);
+
+  const rawSections: Array<{ image?: string; body?: string }> = Array.isArray(
+    entry.data.sections,
+  )
+    ? entry.data.sections
+    : [];
+  const sections: ProjectSection[] = await Promise.all(
+    rawSections.map(async (section) => ({
+      image: section.image || undefined,
+      bodyHtml: await markdownToHtml(section.body ?? ""),
+    })),
+  );
+
   return {
     ...toProjectMeta(entry.slug, entry.data),
-    contentHtml: processed.toString(),
+    contentHtml: await markdownToHtml(entry.content),
+    sections,
   };
 }
 

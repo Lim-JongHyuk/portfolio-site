@@ -10,21 +10,46 @@ backend:
 # 사용법: 터미널 1) npx decap-server  터미널 2) npm run dev  → http://localhost:3000/admin/
 local_backend: true
 
+# editorial_workflow: 저장하면 바로 master에 커밋되지 않고
+# 초안(Draft) → 검토(In review) → 발행(Ready)의 단계를 거칩니다.
+# 발행 버튼을 눌러야 실제 사이트에 반영됩니다.
+publish_mode: editorial_workflow
+
+# 로그인 화면 로고와 미리보기의 "사이트에서 보기" 링크에 사용됩니다.
+logo_url: /admin/logo.svg
+site_url: https://portfolio-site-ivory-iota.vercel.app
+display_url: https://portfolio-site-ivory-iota.vercel.app
+
 media_folder: "public/images/uploads"
 public_folder: "/images/uploads"
 
 collections:
   - name: "project"
     label: "Project"
+    label_singular: "Project"
     folder: "content/project"
     create: true
     slug: "{{slug}}"
+    summary: "{{order}} · {{title}} ({{year}})"
     fields:
       - { label: "Title", name: "title", widget: "string" }
-      - { label: "Summary", name: "summary", widget: "string" }
+      - {
+          label: "Summary",
+          name: "summary",
+          widget: "string",
+          hint: "목록 카드에 보이는 한 줄 소개입니다.",
+        }
       - { label: "Thumbnail", name: "thumbnail", widget: "image", required: false }
-      - { label: "Year", name: "year", widget: "string" }
-      - { label: "Type", name: "type", widget: "string" }
+      - label: "Year"
+        name: "year"
+        widget: "string"
+        pattern: ["^\\d{4}$", "4자리 연도를 입력하세요 (예: 2024)"]
+      - {
+          label: "Type",
+          name: "type",
+          widget: "string",
+          hint: "작업 유형입니다 (예: Brand Identity & Web).",
+        }
       - { label: "Client", name: "client", widget: "string" }
       - { label: "Timeline", name: "timeline", widget: "string" }
       - label: "Category"
@@ -36,19 +61,47 @@ collections:
         name: "order"
         widget: "number"
         default: 1
+        value_type: "int"
+        min: 0
         hint: "숫자가 작을수록 홈/목록 상단에 먼저 노출됩니다."
-      - { label: "Intro", name: "intro", widget: "text" }
-      - { label: "Body", name: "body", widget: "markdown" }
+      - {
+          label: "Intro",
+          name: "intro",
+          widget: "text",
+          hint: "상세 페이지 상단에 크게 보이는 도입부입니다.",
+        }
+      - label: "Content Sections"
+        name: "sections"
+        widget: "list"
+        label_singular: "Section"
+        summary: "{{fields.body}}"
+        hint: "이미지와 본문이 위에서부터 순서대로 번갈아 노출됩니다. 이미지 → 본문이 한 세트입니다."
+        fields:
+          - {
+              label: "Section Image",
+              name: "image",
+              widget: "image",
+              required: false,
+              hint: "비워두면 자리표시자(placeholder)가 표시됩니다.",
+            }
+          - { label: "Body", name: "body", widget: "markdown" }
 
   - name: "article"
     label: "Article"
+    label_singular: "Article"
     folder: "content/article"
     create: true
     slug: "{{slug}}"
+    summary: "{{date}} · {{title}}"
     fields:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Date", name: "date", widget: "datetime", format: "YYYY-MM-DD" }
       - { label: "Category", name: "category", widget: "string" }
-      - { label: "Excerpt", name: "excerpt", widget: "text" }
+      - {
+          label: "Excerpt",
+          name: "excerpt",
+          widget: "text",
+          hint: "목록과 미리보기에 보이는 짧은 발췌문입니다.",
+        }
       - { label: "Thumbnail", name: "thumbnail", widget: "image", required: false }
       - { label: "Body", name: "body", widget: "markdown" }

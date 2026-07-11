@@ -3,10 +3,112 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Content Manager</title>
+    <title>Content Manager · Jonghyuk Lim</title>
     <link href="/admin/config.yml" type="text/yaml" rel="cms-config-url" />
+    <style>
+      @import url("https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css");
+      body {
+        font-family: "Pretendard Variable", Pretendard, -apple-system,
+          "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      }
+    </style>
   </head>
   <body>
     <script src="https://unpkg.com/decap-cms@^3.1.0/dist/decap-cms.js"></script>
+    <script>
+      (function () {
+        if (typeof CMS === "undefined") return;
+
+        // 미리보기 iframe에 실제 사이트 톤의 스타일을 적용합니다.
+        CMS.registerPreviewStyle("/admin/cms-preview.css");
+
+        function val(data, name) {
+          var v = data.get(name);
+          return v == null ? "" : v;
+        }
+
+        // 프로젝트: 이미지 → 본문 → 이미지 → 본문 순서로 실제 상세 페이지처럼 미리보기.
+        var ProjectPreview = createClass({
+          render: function () {
+            try {
+              var data = this.props.entry.get("data");
+              var getAsset = this.props.getAsset;
+
+              var metaItems = [
+                ["Year", val(data, "year")],
+                ["Type", val(data, "type")],
+                ["Client", val(data, "client")],
+                ["Timeline", val(data, "timeline")],
+              ];
+              var metaEls = [];
+              metaItems.forEach(function (pair, i) {
+                metaEls.push(h("dt", { key: "dt" + i }, pair[0]));
+                metaEls.push(h("dd", { key: "dd" + i }, pair[1]));
+              });
+
+              var sectionEls = [];
+              var sections = this.props.widgetsFor("sections");
+              if (sections && sections.forEach) {
+                sections.forEach(function (item, i) {
+                  var img = item.getIn(["data", "image"]);
+                  var imgEl = img
+                    ? h("img", { className: "sec-img", src: String(getAsset(img)) })
+                    : h("div", { className: "sec-ph" }, "Image");
+                  var bodyEl = h(
+                    "div",
+                    { className: "sec-body" },
+                    item.getIn(["widgets", "body"]),
+                  );
+                  sectionEls.push(
+                    h("section", { className: "section", key: "s" + i }, imgEl, bodyEl),
+                  );
+                });
+              }
+
+              return h(
+                "div",
+                { className: "preview" },
+                h("div", { className: "eyebrow" }, val(data, "category") || "Project"),
+                h("h1", {}, val(data, "title")),
+                h("p", { className: "intro" }, val(data, "intro")),
+                h("dl", { className: "meta" }, metaEls),
+                sectionEls,
+              );
+            } catch (e) {
+              return h("div", { className: "preview" }, h("h1", {}, "미리보기 준비 중…"));
+            }
+          },
+        });
+
+        // 아티클: 카테고리 → 제목 → 날짜 → 썸네일 → 본문.
+        var ArticlePreview = createClass({
+          render: function () {
+            try {
+              var data = this.props.entry.get("data");
+              var getAsset = this.props.getAsset;
+              var thumb = val(data, "thumbnail");
+              var imgEl = thumb
+                ? h("img", { className: "sec-img", src: String(getAsset(thumb)) })
+                : h("div", { className: "sec-ph" }, "Image");
+
+              return h(
+                "div",
+                { className: "preview" },
+                h("div", { className: "eyebrow" }, val(data, "category") || "Article"),
+                h("h1", {}, val(data, "title")),
+                h("p", { className: "date" }, val(data, "date")),
+                h("div", { className: "section" }, imgEl),
+                h("div", { className: "sec-body body" }, this.props.widgetFor("body")),
+              );
+            } catch (e) {
+              return h("div", { className: "preview" }, h("h1", {}, "미리보기 준비 중…"));
+            }
+          },
+        });
+
+        CMS.registerPreviewTemplate("project", ProjectPreview);
+        CMS.registerPreviewTemplate("article", ArticlePreview);
+      })();
+    </script>
   </body>
 </html>
