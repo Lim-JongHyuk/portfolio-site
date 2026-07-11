@@ -1,9 +1,11 @@
 backend:
-  name: git-gateway
-  branch: main
+  name: github
+  repo: Lim-JongHyuk/portfolio-site
+  branch: master
+  base_url: https://portfolio-site-ivory-iota.vercel.app
+  auth_endpoint: api/auth
 
-# 배포(GitHub + Netlify Identity 등 OAuth 연동) 전에는 위 git-gateway 백엔드로
-# 로그인할 수 없습니다. local_backend를 켜두면 localhost에서 실행할 때 자동으로
+# local_backend를 켜두면 localhost에서 실행할 때 자동으로
 # 로컬 파일시스템에 직접 저장하는 모드로 전환됩니다.
 # 사용법: 터미널 1) npx decap-server  터미널 2) npm run dev  → http://localhost:3000/admin/
 local_backend: true
