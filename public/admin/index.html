@@ -80,16 +80,49 @@
           },
         });
 
-        // 아티클: 카테고리 → 제목 → 날짜 → 썸네일 → 본문.
+        // 아티클: 이미지 → 텍스트 → 이미지 → 텍스트 순서로 미리보기.
         var ArticlePreview = createClass({
           render: function () {
             try {
               var data = this.props.entry.get("data");
               var getAsset = this.props.getAsset;
-              var thumb = val(data, "thumbnail");
-              var imgEl = thumb
-                ? h("img", { className: "sec-img", src: String(getAsset(thumb)) })
-                : h("div", { className: "sec-ph" }, "Image");
+
+              var sectionEls = [];
+              var sections = this.props.widgetsFor("sections");
+              if (sections && sections.forEach) {
+                sections.forEach(function (item, i) {
+                  var img = item.getIn(["data", "image"]);
+                  var imgEl = img
+                    ? h("img", { className: "sec-img", src: String(getAsset(img)) })
+                    : h("div", { className: "sec-ph" }, "Image");
+                  var bodyEl = h(
+                    "div",
+                    { className: "sec-body" },
+                    item.getIn(["widgets", "body"]),
+                  );
+                  sectionEls.push(
+                    h("section", { className: "section", key: "s" + i }, imgEl, bodyEl),
+                  );
+                });
+              }
+
+              // 섹션이 없으면 썸네일 + 본문으로 대체.
+              if (sectionEls.length === 0) {
+                var thumb = val(data, "thumbnail");
+                var imgEl = thumb
+                  ? h("img", { className: "sec-img", src: String(getAsset(thumb)) })
+                  : h("div", { className: "sec-ph" }, "Image");
+                sectionEls.push(
+                  h("div", { className: "section", key: "fallback" }, imgEl),
+                );
+                sectionEls.push(
+                  h(
+                    "div",
+                    { className: "sec-body body", key: "fallbackbody" },
+                    this.props.widgetFor("body"),
+                  ),
+                );
+              }
 
               return h(
                 "div",
@@ -97,8 +130,7 @@
                 h("div", { className: "eyebrow" }, val(data, "category") || "Article"),
                 h("h1", {}, val(data, "title")),
                 h("p", { className: "date" }, val(data, "date")),
-                h("div", { className: "section" }, imgEl),
-                h("div", { className: "sec-body body" }, this.props.widgetFor("body")),
+                sectionEls,
               );
             } catch (e) {
               return h("div", { className: "preview" }, h("h1", {}, "미리보기 준비 중…"));

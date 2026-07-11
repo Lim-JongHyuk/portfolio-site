@@ -41,7 +41,15 @@ export type ArticleMeta = {
   thumbnail?: string;
 };
 
-export type ArticleData = ArticleMeta & { contentHtml: string };
+export type ArticleSection = {
+  image?: string;
+  bodyHtml: string;
+};
+
+export type ArticleData = ArticleMeta & {
+  contentHtml: string;
+  sections: ArticleSection[];
+};
 
 function readMarkdownFiles(collection: "project" | "article"): {
   slug: string;
@@ -131,7 +139,19 @@ export async function getArticleBySlug(slug: string): Promise<ArticleData | null
   const all = readMarkdownFiles("article");
   const entry = all.find((item) => item.slug === slug);
   if (!entry) return null;
-  const processed = await remark().use(html).process(entry.content);
+
+  const rawSections: Array<{ image?: string; body?: string }> = Array.isArray(
+    entry.data.sections,
+  )
+    ? entry.data.sections
+    : [];
+  const sections: ArticleSection[] = await Promise.all(
+    rawSections.map(async (section) => ({
+      image: section.image || undefined,
+      bodyHtml: await markdownToHtml(section.body ?? ""),
+    })),
+  );
+
   return {
     slug: entry.slug,
     title: entry.data.title ?? "",
@@ -139,6 +159,7 @@ export async function getArticleBySlug(slug: string): Promise<ArticleData | null
     category: entry.data.category ?? "",
     excerpt: entry.data.excerpt ?? "",
     thumbnail: entry.data.thumbnail,
-    contentHtml: processed.toString(),
+    contentHtml: await markdownToHtml(entry.content),
+    sections,
   };
 }
