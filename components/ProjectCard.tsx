@@ -6,10 +6,18 @@ export default function ProjectCard({ project }: { project: ProjectMeta }) {
   return (
     <Link href={`/project/${project.slug}`} className="group block">
       <div className="overflow-hidden">
-        <Placeholder
-          label={project.title}
-          className="w-full transition-transform duration-500 ease-out group-hover:scale-105"
-        />
+        {project.thumbnail ? (
+          <img
+            src={project.thumbnail}
+            alt=""
+            className="aspect-[4/3] w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+          />
+        ) : (
+          <Placeholder
+            label={project.title}
+            className="w-full transition-transform duration-500 ease-out group-hover:scale-105"
+          />
+        )}
       </div>
       <h3 className="mt-4 text-base font-medium transition-transform duration-200 group-hover:translate-x-0.5">
         {project.title}

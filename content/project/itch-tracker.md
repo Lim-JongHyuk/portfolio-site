@@ -1,7 +1,7 @@
 ---
 title: "Itch Tracker / 가려움추적기"
 summary: "피부 가려움 증상을 기록하고 완화 방법을 찾아가는 헬스케어 앱."
-thumbnail: ""
+thumbnail: "/projects/itch-tracker/itch-tracker-01.jpg"
 year: "2024"
 type: "Product Design & Development"
 client: "Personal Project"
