@@ -5,6 +5,20 @@
 :root {
   --font-sans: var(--font-pretendard), -apple-system, BlinkMacSystemFont,
     "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+
+  --color-ink: #111111;
+  --color-paper: #fafaf9;
+  --color-muted: #6b6b6b;
+  --color-line: #e5e5e5;
+  --color-body: #3f3f3f;
+}
+
+.dark {
+  --color-ink: #f2f2f0;
+  --color-paper: #0b0b0b;
+  --color-muted: #9a9a9a;
+  --color-line: #2a2a2a;
+  --color-body: #cfcfcf;
 }
 
 html {
@@ -13,8 +27,9 @@ html {
 
 body {
   font-family: var(--font-sans);
-  background-color: #fafaf9;
-  color: #111111;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .prose-content h2 {
@@ -26,11 +41,11 @@ body {
 
 .prose-content p {
   margin-bottom: 1rem;
-  color: #3f3f3f;
+  color: var(--color-body);
 }
 
 .prose-content em {
-  color: #6b6b6b;
+  color: var(--color-muted);
 }
 
 .prose-content img {

@@ -6,6 +6,7 @@ import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import StatusBadge from "./StatusBadge";
 import SocialLinks from "./SocialLinks";
+import ThemeToggle from "./ThemeToggle";
 
 const NAV_ITEMS = [
   { label: "Home", href: "/" },
@@ -99,8 +100,9 @@ export default function Sidebar() {
           >
             JONGHYUK LIM
           </Link>
-          <div className="mt-4">
+          <div className="mt-4 flex items-center justify-between gap-2">
             <StatusBadge />
+            <ThemeToggle />
           </div>
           <div className="mt-10">
             <NavList />
@@ -156,7 +158,10 @@ export default function Sidebar() {
               animate={{ y: 0, opacity: 1 }}
               transition={{ duration: 0.25, delay: 0.05 }}
             >
-              <StatusBadge />
+              <div className="flex items-center justify-between gap-2">
+                <StatusBadge />
+                <ThemeToggle />
+              </div>
               <div className="mt-8 text-2xl">
                 <nav className="flex flex-col gap-5">
                   {NAV_ITEMS.map((item) => (

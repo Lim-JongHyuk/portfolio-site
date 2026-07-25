@@ -39,6 +39,7 @@ export type ArticleMeta = {
   category: string;
   excerpt: string;
   thumbnail?: string;
+  externalUrl?: string;
 };
 
 export type ArticleSection = {
@@ -131,6 +132,7 @@ export function getAllArticles(): ArticleMeta[] {
       category: data.category ?? "",
       excerpt: data.excerpt ?? "",
       thumbnail: data.thumbnail,
+      externalUrl: data.externalUrl,
     }))
     .sort((a, b) => (a.date < b.date ? 1 : -1));
 }

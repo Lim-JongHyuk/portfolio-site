@@ -6,7 +6,7 @@ export default function ContactSection() {
   const [submitted, setSubmitted] = useState(false);
 
   return (
-    <section id="contact" className="scroll-mt-20 bg-ink px-6 py-16 text-paper sm:px-10 sm:py-20">
+    <section id="contact" className="scroll-mt-20 bg-neutral-950 px-6 py-16 text-neutral-50 sm:px-10 sm:py-20">
       <div className="mx-auto max-w-content">
         <span className="text-xs uppercase tracking-widest text-neutral-400">
           (006)
@@ -16,7 +16,7 @@ export default function ContactSection() {
         </h2>
 
         <div className="mt-6 max-w-lg text-sm text-neutral-400">
-          <p className="font-medium text-paper">
+          <p className="font-medium text-neutral-50">
             How can I start a project with you?
           </p>
           <p className="mt-2">
@@ -39,7 +39,7 @@ export default function ContactSection() {
               <input
                 type="text"
                 placeholder="Jane Smith"
-                className="mt-2 w-full border-b border-neutral-600 bg-transparent py-2 text-base outline-none placeholder:text-neutral-500 focus:border-paper sm:text-sm"
+                className="mt-2 w-full border-b border-neutral-600 bg-transparent py-2 text-base outline-none placeholder:text-neutral-500 focus:border-neutral-50 sm:text-sm"
               />
             </div>
             <div>
@@ -49,7 +49,7 @@ export default function ContactSection() {
               <input
                 type="email"
                 placeholder="jane@framer.com"
-                className="mt-2 w-full border-b border-neutral-600 bg-transparent py-2 text-base outline-none placeholder:text-neutral-500 focus:border-paper sm:text-sm"
+                className="mt-2 w-full border-b border-neutral-600 bg-transparent py-2 text-base outline-none placeholder:text-neutral-500 focus:border-neutral-50 sm:text-sm"
               />
             </div>
             <div>
@@ -59,7 +59,7 @@ export default function ContactSection() {
               <textarea
                 placeholder="Enter your message"
                 rows={4}
-                className="mt-2 w-full border-b border-neutral-600 bg-transparent py-2 text-base outline-none placeholder:text-neutral-500 focus:border-paper sm:text-sm"
+                className="mt-2 w-full border-b border-neutral-600 bg-transparent py-2 text-base outline-none placeholder:text-neutral-500 focus:border-neutral-50 sm:text-sm"
               />
             </div>
             <button
@@ -94,7 +94,7 @@ export default function ContactSection() {
                 <input
                   type="email"
                   placeholder="name@email.com"
-                  className="w-full border-b border-neutral-600 bg-transparent py-2 text-base outline-none placeholder:text-neutral-500 focus:border-paper sm:text-sm"
+                  className="w-full border-b border-neutral-600 bg-transparent py-2 text-base outline-none placeholder:text-neutral-500 focus:border-neutral-50 sm:text-sm"
                 />
                 <button type="submit" className="whitespace-nowrap text-sm hover:opacity-70">
                   Subscribe
