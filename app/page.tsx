@@ -1,9 +1,9 @@
 import Link from "next/link";
-import PhilosophyCard from "@/components/PhilosophyCard";
 import ProjectCard from "@/components/ProjectCard";
 import ContactSection from "@/components/ContactSection";
 import FadeIn from "@/components/FadeIn";
 import TypewriterHeadline from "@/components/TypewriterHeadline";
+import PrinciplesSection from "@/components/PrinciplesSection";
 import { getAllProjects } from "@/lib/content";
 
 const PRINCIPLES = [
@@ -30,6 +30,30 @@ const PRINCIPLES = [
   },
 ];
 
+const CAPABILITIES = [
+  {
+    index: "01",
+    titleKo: "다재다능한 툴 활용",
+    titleEn: "Cross-Platform Fluency",
+    description:
+      "Figma, Framer, Webflow, 아임웹, 카페24, 가비아, 워드프레스 등 다양한 웹 빌더와 CMS를 폭넓게 다룹니다. 프로젝트의 성격과 목적에 맞는 최적의 플랫폼을 선택해 결과물을 완성합니다.",
+  },
+  {
+    index: "02",
+    titleKo: "SEO 최적화 설계",
+    titleEn: "SEO-Optimized Design",
+    description:
+      "메타 태그, 시맨틱 마크업, 사이트 구조 등 기술적 SEO 요소를 디자인 단계부터 반영합니다. 검색엔진에 친화적이면서도 탐색이 편한 UX로 웹사이트의 지속 가능한 가치를 높입니다.",
+  },
+  {
+    index: "03",
+    titleKo: "풀스택 퍼블리싱",
+    titleEn: "Full-Stack Publishing",
+    description:
+      "웹호스팅, SSL 보안 인증, 도메인 라우팅 등 웹 인프라 전반을 이해하고 기획부터 배포까지 아우릅니다. 개발자와 기획자 사이의 가교로서, 서버 환경과 로딩 속도까지 고려한 프로덕트를 완성합니다.",
+  },
+];
+
 export default function HomePage() {
   const projects = getAllProjects();
 
@@ -39,22 +63,8 @@ export default function HomePage() {
         <div className="mx-auto max-w-content">
           <TypewriterHeadline />
 
-          <div className="mt-16">
-            {PRINCIPLES.map((p, i) => (
-              <FadeIn key={p.index} delay={i * 0.08}>
-                <PhilosophyCard {...p} />
-              </FadeIn>
-            ))}
-          </div>
-
-          <FadeIn delay={0.1}>
-            <Link
-              href="/#contact"
-              className="mt-10 inline-block rounded-full border border-ink px-5 py-2 text-sm transition-all duration-200 hover:scale-[1.03] hover:bg-ink hover:text-paper"
-            >
-              Book a call →
-            </Link>
-          </FadeIn>
+          <PrinciplesSection title="Design Principles" principles={PRINCIPLES} />
+          <PrinciplesSection title="Technical Capabilities" principles={CAPABILITIES} />
         </div>
       </section>
 
