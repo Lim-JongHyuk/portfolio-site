@@ -2,6 +2,7 @@
 title: "후라토식당 / Furato Shokudo"
 summary: "일본식 선술집 콘셉트의 브랜드 아이덴티티와 사이니지 디자인."
 thumbnail: "/projects/furato/furato-01.jpg"
+websiteUrl: ""
 year: "2024"
 type: "Brand Identity & Signage Design"
 client: "후라토식당"

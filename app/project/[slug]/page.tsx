@@ -33,6 +33,23 @@ export default async function ProjectDetailPage({
           {project.intro}
         </p>
 
+        {project.websiteUrl && (
+          <div className="mt-6">
+            <a
+              href={project.websiteUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block rounded-full border border-ink px-5 py-2 text-sm transition-all duration-200 hover:scale-[1.03] hover:bg-ink hover:text-paper"
+            >
+              View Website →
+            </a>
+            <p className="mt-3 max-w-2xl text-xs text-muted">
+              * 비밀유지(NDA) 프로젝트로 인해, 실제 웹사이트 대신 더미(Dummy) 콘텐츠로
+              재구성한 데모입니다.
+            </p>
+          </div>
+        )}
+
         <dl className="mt-10 grid grid-cols-2 gap-y-6 border-y border-line py-6 text-sm sm:grid-cols-4">
           {meta.map((item) => (
             <div key={item.label}>
