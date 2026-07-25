@@ -14,6 +14,19 @@ const INTERESTS = ["타이포그래피", "인터랙션 디자인", "사진", "�
 
 const DO_LIST = ["Design", "Prototype", "Direct", "Ship"];
 
+const SIDE_PROJECTS = [
+  {
+    title: "디자이너 툴킷",
+    description: "디자이너의 실무 워크플로우를 돕는 도구 모음 대시보드.",
+    url: "https://designer-toolkit-ten.vercel.app/#/dashboard",
+  },
+  {
+    title: "모션 라이브러리",
+    description: "재사용 가능한 인터랙션 · 모션 컴포넌트 라이브러리.",
+    url: "https://interaction-library-three.vercel.app/",
+  },
+];
+
 export default function AboutPage() {
   return (
     <section className="px-6 py-16 sm:px-10 sm:py-24">
@@ -80,6 +93,28 @@ export default function AboutPage() {
             </ul>
           </FadeIn>
         </div>
+
+        <FadeIn delay={0.2} className="mt-20">
+          <h2 className="text-sm uppercase tracking-wide text-muted">
+            Side Projects
+          </h2>
+          <div className="mt-6 grid gap-6 sm:grid-cols-2">
+            {SIDE_PROJECTS.map((project) => (
+              <a
+                key={project.title}
+                href={project.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group block border-t border-line pt-6"
+              >
+                <h3 className="text-base font-medium transition-transform duration-200 group-hover:translate-x-0.5">
+                  {project.title} ↗
+                </h3>
+                <p className="mt-1 text-sm text-muted">{project.description}</p>
+              </a>
+            ))}
+          </div>
+        </FadeIn>
       </div>
     </section>
   );
