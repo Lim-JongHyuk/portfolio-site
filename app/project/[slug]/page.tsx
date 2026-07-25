@@ -45,36 +45,48 @@ export default async function ProjectDetailPage({
 
         {project.sections.length > 0 ? (
           <div className="mt-16 space-y-16 sm:space-y-24">
-            {project.sections.map((section, index) => (
-              <section key={index}>
-                {section.image ? (
-                  <img
-                    src={section.image}
-                    alt=""
-                    className="aspect-[16/9] w-full object-cover"
-                  />
-                ) : (
-                  <Placeholder
-                    label={project.title}
-                    aspect=""
-                    className="w-full aspect-[16/9]"
-                  />
-                )}
-                {section.bodyHtml && (
-                  <div
-                    className="prose-content mx-auto mt-8 max-w-2xl text-base leading-relaxed"
-                    dangerouslySetInnerHTML={{ __html: section.bodyHtml }}
-                  />
-                )}
-              </section>
-            ))}
+            {project.sections.map((section, index) => {
+              const image =
+                section.image || (index === 0 ? project.thumbnail : undefined);
+              return (
+                <section key={index}>
+                  {image ? (
+                    <img
+                      src={image}
+                      alt=""
+                      className="aspect-[16/9] w-full object-cover"
+                    />
+                  ) : (
+                    <Placeholder
+                      label={project.title}
+                      aspect=""
+                      className="w-full aspect-[16/9]"
+                    />
+                  )}
+                  {section.bodyHtml && (
+                    <div
+                      className="prose-content mx-auto mt-8 max-w-2xl text-base leading-relaxed"
+                      dangerouslySetInnerHTML={{ __html: section.bodyHtml }}
+                    />
+                  )}
+                </section>
+              );
+            })}
           </div>
         ) : (
           <>
-            <Placeholder
-              label={project.title}
-              className="mt-16 w-full aspect-[16/9]"
-            />
+            {project.thumbnail ? (
+              <img
+                src={project.thumbnail}
+                alt=""
+                className="mt-16 aspect-[16/9] w-full object-cover"
+              />
+            ) : (
+              <Placeholder
+                label={project.title}
+                className="mt-16 w-full aspect-[16/9]"
+              />
+            )}
             <div
               className="prose-content mx-auto mt-12 max-w-2xl text-base leading-relaxed"
               dangerouslySetInnerHTML={{ __html: project.contentHtml }}
