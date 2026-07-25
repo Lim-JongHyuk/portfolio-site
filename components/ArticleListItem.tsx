@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import Placeholder from "./Placeholder";
 import type { ArticleMeta } from "@/lib/content";
@@ -9,17 +10,20 @@ export default function ArticleListItem({ article }: { article: ArticleMeta }) {
     <>
       <div className="flex gap-4 sm:items-center">
         {!isExternal && (
-          <div className="w-24 shrink-0 overflow-hidden sm:w-28">
+          <div className="relative aspect-[4/3] w-24 shrink-0 overflow-hidden sm:w-28">
             {article.thumbnail ? (
-              <img
+              <Image
                 src={article.thumbnail}
                 alt=""
-                className="aspect-[4/3] w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                fill
+                sizes="112px"
+                className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
               />
             ) : (
               <Placeholder
                 label={article.title}
-                className="w-full transition-transform duration-500 ease-out group-hover:scale-105"
+                aspect=""
+                className="h-full w-full transition-transform duration-500 ease-out group-hover:scale-105"
               />
             )}
           </div>

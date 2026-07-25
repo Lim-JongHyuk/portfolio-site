@@ -91,7 +91,7 @@ export default function HomePage() {
           <div className="mt-10 grid gap-10 sm:grid-cols-2">
             {projects.map((project, i) => (
               <FadeIn key={project.slug} delay={i * 0.08}>
-                <ProjectCard project={project} />
+                <ProjectCard project={project} priority={i === 0} />
               </FadeIn>
             ))}
           </div>

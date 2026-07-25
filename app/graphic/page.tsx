@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Placeholder from "@/components/Placeholder";
 import FadeIn from "@/components/FadeIn";
 
@@ -27,15 +28,19 @@ export default function GraphicPage() {
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {GALLERY.map((item, i) => (
             <FadeIn key={item.label} delay={i * 0.05}>
-              {item.image ? (
-                <img
-                  src={item.image}
-                  alt=""
-                  className="aspect-[4/3] w-full object-cover transition-transform duration-500 ease-out hover:scale-105"
-                />
-              ) : (
-                <Placeholder label={item.label} />
-              )}
+              <div className="relative aspect-[4/3] w-full overflow-hidden">
+                {item.image ? (
+                  <Image
+                    src={item.image}
+                    alt=""
+                    fill
+                    sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                    className="object-cover transition-transform duration-500 ease-out hover:scale-105"
+                  />
+                ) : (
+                  <Placeholder label={item.label} aspect="" className="h-full w-full" />
+                )}
+              </div>
             </FadeIn>
           ))}
         </div>

@@ -42,7 +42,7 @@ export default function ProjectFilterGrid({
       <div className="mt-10 grid gap-10 sm:grid-cols-2">
         {filtered.map((project, i) => (
           <FadeIn key={project.slug} delay={i * 0.06}>
-            <ProjectCard project={project} />
+            <ProjectCard project={project} priority={i === 0} />
           </FadeIn>
         ))}
       </div>

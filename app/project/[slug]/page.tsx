@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import Placeholder from "@/components/Placeholder";
 import { getAllProjects, getProjectBySlug } from "@/lib/content";
@@ -50,19 +51,24 @@ export default async function ProjectDetailPage({
                 section.image || (index === 0 ? project.thumbnail : undefined);
               return (
                 <section key={index}>
-                  {image ? (
-                    <img
-                      src={image}
-                      alt=""
-                      className="aspect-[16/9] w-full object-cover"
-                    />
-                  ) : (
-                    <Placeholder
-                      label={project.title}
-                      aspect=""
-                      className="w-full aspect-[16/9]"
-                    />
-                  )}
+                  <div className="relative aspect-[16/9] w-full overflow-hidden">
+                    {image ? (
+                      <Image
+                        src={image}
+                        alt=""
+                        fill
+                        sizes="(min-width: 1120px) 1120px, 100vw"
+                        className="object-cover"
+                        priority={index === 0}
+                      />
+                    ) : (
+                      <Placeholder
+                        label={project.title}
+                        aspect=""
+                        className="h-full w-full"
+                      />
+                    )}
+                  </div>
                   {section.bodyHtml && (
                     <div
                       className="prose-content mx-auto mt-8 max-w-2xl text-base leading-relaxed"
@@ -75,18 +81,20 @@ export default async function ProjectDetailPage({
           </div>
         ) : (
           <>
-            {project.thumbnail ? (
-              <img
-                src={project.thumbnail}
-                alt=""
-                className="mt-16 aspect-[16/9] w-full object-cover"
-              />
-            ) : (
-              <Placeholder
-                label={project.title}
-                className="mt-16 w-full aspect-[16/9]"
-              />
-            )}
+            <div className="relative mt-16 aspect-[16/9] w-full overflow-hidden">
+              {project.thumbnail ? (
+                <Image
+                  src={project.thumbnail}
+                  alt=""
+                  fill
+                  sizes="(min-width: 1120px) 1120px, 100vw"
+                  className="object-cover"
+                  priority
+                />
+              ) : (
+                <Placeholder label={project.title} aspect="" className="h-full w-full" />
+              )}
+            </div>
             <div
               className="prose-content mx-auto mt-12 max-w-2xl text-base leading-relaxed"
               dangerouslySetInnerHTML={{ __html: project.contentHtml }}

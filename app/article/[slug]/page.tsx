@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import Placeholder from "@/components/Placeholder";
 import { getAllArticles, getArticleBySlug } from "@/lib/content";
@@ -29,19 +30,24 @@ export default async function ArticleDetailPage({
           <div className="mt-12 space-y-14 sm:space-y-20">
             {article.sections.map((section, index) => (
               <section key={index}>
-                {section.image ? (
-                  <img
-                    src={section.image}
-                    alt=""
-                    className="aspect-[16/9] w-full object-cover"
-                  />
-                ) : (
-                  <Placeholder
-                    label={article.title}
-                    aspect=""
-                    className="w-full aspect-[16/9]"
-                  />
-                )}
+                <div className="relative aspect-[16/9] w-full overflow-hidden">
+                  {section.image ? (
+                    <Image
+                      src={section.image}
+                      alt=""
+                      fill
+                      sizes="(min-width: 1120px) 1120px, 100vw"
+                      className="object-cover"
+                      priority={index === 0}
+                    />
+                  ) : (
+                    <Placeholder
+                      label={article.title}
+                      aspect=""
+                      className="h-full w-full"
+                    />
+                  )}
+                </div>
                 {section.bodyHtml && (
                   <div
                     className="prose-content mx-auto mt-8 max-w-2xl text-base leading-relaxed"
@@ -53,19 +59,20 @@ export default async function ArticleDetailPage({
           </div>
         ) : (
           <>
-            {article.thumbnail ? (
-              <img
-                src={article.thumbnail}
-                alt=""
-                className="mt-10 aspect-[16/9] w-full object-cover"
-              />
-            ) : (
-              <Placeholder
-                label={article.title}
-                aspect=""
-                className="mt-10 w-full aspect-[16/9]"
-              />
-            )}
+            <div className="relative mt-10 aspect-[16/9] w-full overflow-hidden">
+              {article.thumbnail ? (
+                <Image
+                  src={article.thumbnail}
+                  alt=""
+                  fill
+                  sizes="(min-width: 1120px) 1120px, 100vw"
+                  className="object-cover"
+                  priority
+                />
+              ) : (
+                <Placeholder label={article.title} aspect="" className="h-full w-full" />
+              )}
+            </div>
             <div
               className="prose-content mx-auto mt-12 max-w-2xl text-base leading-relaxed"
               dangerouslySetInnerHTML={{ __html: article.contentHtml }}
