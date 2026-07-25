@@ -9,6 +9,7 @@ type: "Brand Identity & Signage Design"
 client: "후라토식당"
 timeline: "5 weeks"
 category: "Graphic"
+industry: "F&B"
 order: 3
 intro: >
   후라토식당은 일본식 선술집(이자카야) 콘셉트의 외식 브랜드입니다. 매장 사이니지와

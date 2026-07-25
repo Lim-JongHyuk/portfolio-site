@@ -6,7 +6,12 @@ import html from "remark-html";
 
 const CONTENT_DIR = path.join(process.cwd(), "content");
 
-export { PROJECT_CATEGORIES, type ProjectCategory } from "./constants";
+export {
+  PROJECT_CATEGORIES,
+  type ProjectCategory,
+  PROJECT_INDUSTRIES,
+  type ProjectIndustry,
+} from "./constants";
 
 export type ProjectMeta = {
   slug: string;
@@ -19,6 +24,7 @@ export type ProjectMeta = {
   timeline: string;
   intro: string;
   category: string;
+  industry?: string;
   order: number;
   websiteUrl?: string;
   hasWebsiteButton?: boolean;
@@ -85,6 +91,7 @@ function toProjectMeta(slug: string, data: Record<string, any>): ProjectMeta {
     timeline: data.timeline ?? "",
     intro: data.intro ?? "",
     category: data.category ?? "Website",
+    industry: data.industry || undefined,
     order: typeof data.order === "number" ? data.order : 999,
     websiteUrl: data.websiteUrl || undefined,
     hasWebsiteButton: Boolean(data.websiteButton),

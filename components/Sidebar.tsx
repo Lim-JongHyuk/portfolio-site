@@ -11,6 +11,7 @@ import ThemeToggle from "./ThemeToggle";
 const NAV_ITEMS = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
+  { label: "Services", href: "/services" },
   { label: "Project", href: "/project" },
   { label: "Graphic", href: "/graphic" },
   { label: "Article", href: "/article" },

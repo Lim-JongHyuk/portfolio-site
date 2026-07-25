@@ -9,6 +9,7 @@ type: "Brand Identity & Visual Design"
 client: "Lijin Clinic"
 timeline: "6 weeks"
 category: "Graphic"
+industry: "헬스케어"
 order: 6
 intro: >
   리진의원(Lijin Clinic)은 피부과 전문 병원을 위한 브랜드 비주얼을 담당한

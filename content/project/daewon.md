@@ -7,6 +7,7 @@ type: "Content & Illustration Design"
 client: "대원제약"
 timeline: "4 weeks"
 category: "Graphic"
+industry: "헬스케어"
 order: 4
 intro: >
   대원제약은 국내 제약 브랜드로, 해외여행·상비약 등 생활 밀착형 건강 정보를 SNS

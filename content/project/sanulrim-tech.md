@@ -7,6 +7,7 @@ type: "Website Design & Development"
 client: "산울림테크"
 timeline: "6 weeks"
 category: "Website"
+industry: "테크"
 order: 8
 intro: >
   산울림테크는 기술 기반 서비스를 제공하는 기업으로, 웹사이트를 통해 브랜드의

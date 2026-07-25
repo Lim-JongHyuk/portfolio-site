@@ -7,6 +7,7 @@ type: "Product Design & Development"
 client: "Personal Project"
 timeline: "6 weeks"
 category: "Interaction"
+industry: "헬스케어"
 order: 1
 intro: >
   피부로 고통받는 사람들의 공통적인 증상은 무엇일까? 바로 가려움이다. 가려운 부위가

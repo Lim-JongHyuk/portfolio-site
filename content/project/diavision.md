@@ -9,6 +9,7 @@ type: "Content & Illustration Design"
 client: "Diavision"
 timeline: "4 weeks"
 category: "Graphic"
+industry: "헬스케어"
 order: 7
 intro: >
   디아비전(Diavision)은 헬스케어 서비스의 정보를 친근한 일러스트와 콘텐츠로

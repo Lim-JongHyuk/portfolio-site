@@ -7,6 +7,7 @@ type: "Email Design & Mailchimp Development"
 client: "HL만도 (HL Mando)"
 timeline: "4 weeks"
 category: "Graphic"
+industry: "제조"
 order: 5
 intro: >
   HL만도는 자동차 섀시·브레이크 시스템을 다루는 모빌리티 기업입니다. 정기

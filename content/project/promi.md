@@ -9,6 +9,7 @@ type: "Web/App Design & Development"
 client: "Personal Project"
 timeline: "8 weeks"
 category: "Website"
+industry: "테크"
 order: 2
 intro: >
   프로미(Promi)는 생성형 AI 아트를 위한 프롬프트를 검색하고 아카이브할 수 있는

@@ -9,6 +9,7 @@ type: "Website Design & Development"
 client: "KNIC (영림원소프트랩 남부지사)"
 timeline: "6 weeks"
 category: "Website"
+industry: "테크"
 order: 9
 intro: >
   케이엔아이씨(KNIC)는 영림원소프트랩의 남부지사이자 30년 ERP 구축 노하우를
