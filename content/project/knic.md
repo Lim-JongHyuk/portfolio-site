@@ -3,6 +3,7 @@ title: "케이엔아이씨 / KNIC"
 summary: "ERP 컨설팅 기업을 위한 기업 웹사이트 디자인."
 thumbnail: "/projects/knic/knic-01.jpg"
 websiteUrl: ""
+websiteButton: true
 year: "2024"
 type: "Website Design & Development"
 client: "KNIC (영림원소프트랩 남부지사)"

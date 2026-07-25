@@ -33,16 +33,25 @@ export default async function ProjectDetailPage({
           {project.intro}
         </p>
 
-        {project.websiteUrl && (
+        {project.hasWebsiteButton && (
           <div className="mt-6">
-            <a
-              href={project.websiteUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block rounded-full border border-ink px-5 py-2 text-sm transition-all duration-200 hover:scale-[1.03] hover:bg-ink hover:text-paper"
-            >
-              View Website →
-            </a>
+            {project.websiteUrl ? (
+              <a
+                href={project.websiteUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-block rounded-full border border-ink px-5 py-2 text-sm transition-all duration-200 hover:scale-[1.03] hover:bg-ink hover:text-paper"
+              >
+                View Website →
+              </a>
+            ) : (
+              <span
+                aria-disabled="true"
+                className="inline-block cursor-not-allowed rounded-full border border-line px-5 py-2 text-sm text-muted"
+              >
+                View Website (준비중)
+              </span>
+            )}
             <p className="mt-3 max-w-2xl text-xs text-muted">
               * 비밀유지(NDA) 프로젝트로 인해, 실제 웹사이트 대신 더미(Dummy) 콘텐츠로
               재구성한 데모입니다.

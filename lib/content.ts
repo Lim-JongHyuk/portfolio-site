@@ -21,6 +21,7 @@ export type ProjectMeta = {
   category: string;
   order: number;
   websiteUrl?: string;
+  hasWebsiteButton?: boolean;
 };
 
 export type ProjectSection = {
@@ -86,6 +87,7 @@ function toProjectMeta(slug: string, data: Record<string, any>): ProjectMeta {
     category: data.category ?? "Website",
     order: typeof data.order === "number" ? data.order : 999,
     websiteUrl: data.websiteUrl || undefined,
+    hasWebsiteButton: Boolean(data.websiteButton),
   };
 }
 
