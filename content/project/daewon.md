@@ -1,18 +1,19 @@
 ---
-title: "대원제약 / Daewon Pharmaceutical"
+title: "온담제약 / Ondam Pharmaceutical (가명)"
 summary: "제약 브랜드를 위한 헬스케어 정보 콘텐츠 디자인."
 thumbnail: "/projects/daewon/daewon-01.jpg"
 year: "2024"
 type: "Content & Illustration Design"
-client: "대원제약"
+client: "온담제약 (가명)"
 timeline: "4 weeks"
 category: "Graphic"
 industry: "헬스케어"
 order: 4
 intro: >
-  대원제약은 국내 제약 브랜드로, 해외여행·상비약 등 생활 밀착형 건강 정보를 SNS
+  온담제약은 국내 제약 브랜드로, 해외여행·상비약 등 생활 밀착형 건강 정보를 SNS
   콘텐츠로 전달하는 프로젝트를 진행했습니다. (임시 소개 문구이며, 추후 실제
-  프로젝트 내용으로 교체 예정입니다.)
+  프로젝트 내용으로 교체 예정입니다. ※ '온담제약'은 클라이언트 정보 보호를 위한
+  가명이며 실제 상호명이 아닙니다.)
 sections:
   - image: ""
     body: |

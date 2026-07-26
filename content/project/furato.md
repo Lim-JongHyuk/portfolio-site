@@ -1,20 +1,21 @@
 ---
-title: "후라토식당 / Furato Shokudo"
+title: "유즈야식당 / Yuzuya Shokudo (가명)"
 summary: "일본식 선술집 콘셉트의 브랜드 아이덴티티와 사이니지 디자인."
 thumbnail: "/projects/furato/furato-01.jpg"
 websiteUrl: ""
 websiteButton: true
 year: "2024"
 type: "Brand Identity & Signage Design"
-client: "후라토식당"
+client: "유즈야식당 (가명)"
 timeline: "5 weeks"
 category: "Graphic"
 industry: "F&B"
 order: 3
 intro: >
-  후라토식당은 일본식 선술집(이자카야) 콘셉트의 외식 브랜드입니다. 매장 사이니지와
+  유즈야식당은 일본식 선술집(이자카야) 콘셉트의 외식 브랜드입니다. 매장 사이니지와
   로고타입을 중심으로 브랜드 경험을 설계한 프로젝트입니다. (임시 소개 문구이며,
-  추후 실제 프로젝트 내용으로 교체 예정입니다.)
+  추후 실제 프로젝트 내용으로 교체 예정입니다. ※ '유즈야식당'은 클라이언트 정보
+  보호를 위한 가명이며 실제 상호명이 아닙니다.)
 sections:
   - image: ""
     body: |

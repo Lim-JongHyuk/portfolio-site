@@ -1,19 +1,20 @@
 ---
-title: "리진의원 / Lijin Clinic"
+title: "소담의원 / Sodam Clinic (가명)"
 summary: "피부과 전문 병원을 위한 브랜드 비주얼 및 콘텐츠 디자인."
 thumbnail: "/projects/lijin/lijin-01.jpg"
 websiteUrl: ""
 websiteButton: true
 year: "2024"
 type: "Brand Identity & Visual Design"
-client: "Lijin Clinic"
+client: "소담의원 (가명)"
 timeline: "6 weeks"
 category: "Graphic"
 industry: "헬스케어"
 order: 6
 intro: >
-  리진의원(Lijin Clinic)은 피부과 전문 병원을 위한 브랜드 비주얼을 담당한
-  프로젝트입니다. (임시 소개 문구이며, 추후 실제 프로젝트 내용으로 교체 예정입니다.)
+  소담의원(Sodam Clinic)은 피부과 전문 병원을 위한 브랜드 비주얼을 담당한
+  프로젝트입니다. (임시 소개 문구이며, 추후 실제 프로젝트 내용으로 교체 예정입니다.
+  ※ '소담의원'은 클라이언트 정보 보호를 위한 가명이며 실제 상호명이 아닙니다.)
 sections:
   - image: ""
     body: |

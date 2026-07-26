@@ -1,20 +1,21 @@
 ---
-title: "디아비전 / Diavision"
+title: "모모헬스 / Momo Health (가명)"
 summary: "헬스케어 서비스를 위한 콘텐츠 일러스트레이션 디자인."
 thumbnail: "/projects/diavision/diavision-01.jpg"
 websiteUrl: ""
 websiteButton: true
 year: "2024"
 type: "Content & Illustration Design"
-client: "Diavision"
+client: "모모헬스 (가명)"
 timeline: "4 weeks"
 category: "Graphic"
 industry: "헬스케어"
 order: 7
 intro: >
-  디아비전(Diavision)은 헬스케어 서비스의 정보를 친근한 일러스트와 콘텐츠로
+  모모헬스(Momo Health)는 헬스케어 서비스의 정보를 친근한 일러스트와 콘텐츠로
   전달하는 프로젝트입니다. (임시 소개 문구이며, 추후 실제 프로젝트 내용으로
-  교체 예정입니다.)
+  교체 예정입니다. ※ '모모헬스'는 클라이언트 정보 보호를 위한 가명이며 실제
+  상호명이 아닙니다.)
 sections:
   - image: ""
     body: |

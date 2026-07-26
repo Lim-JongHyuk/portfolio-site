@@ -1,19 +1,20 @@
 ---
-title: "HL만도"
+title: "한빛모빌리티 (가명)"
 summary: "자동차 부품 기업을 위한 이메일 뉴스레터 디자인 및 코딩."
 thumbnail: ""
 year: "2024"
 type: "Email Design & Mailchimp Development"
-client: "HL만도 (HL Mando)"
+client: "한빛모빌리티 (Hanbit Mobility) (가명)"
 timeline: "4 weeks"
 category: "Graphic"
 industry: "제조"
 order: 5
 intro: >
-  HL만도는 자동차 섀시·브레이크 시스템을 다루는 모빌리티 기업입니다. 정기
+  한빛모빌리티는 자동차 섀시·브레이크 시스템을 다루는 모빌리티 기업입니다. 정기
   발행되는 이메일 뉴스레터의 비주얼 디자인과 메일침프(Mailchimp) 기반 코딩을
   함께 담당한 프로젝트입니다. (임시 소개 문구이며, 추후 실제 프로젝트 내용으로
-  교체 예정입니다.)
+  교체 예정입니다. ※ '한빛모빌리티'는 클라이언트 정보 보호를 위한 가명이며 실제
+  상호명이 아닙니다.)
 sections:
   - image: ""
     body: |

@@ -1,18 +1,19 @@
 ---
-title: "산울림테크"
+title: "이음테크 (가명)"
 summary: "테크 기업을 위한 브랜드 웹사이트 디자인."
 thumbnail: ""
 year: "2024"
 type: "Website Design & Development"
-client: "산울림테크"
+client: "이음테크 (가명)"
 timeline: "6 weeks"
 category: "Website"
 industry: "테크"
 order: 8
 intro: >
-  산울림테크는 기술 기반 서비스를 제공하는 기업으로, 웹사이트를 통해 브랜드의
+  이음테크는 기술 기반 서비스를 제공하는 기업으로, 웹사이트를 통해 브랜드의
   전문성과 신뢰도를 전달하고자 했습니다. (임시 소개 문구이며, 추후 실제
-  프로젝트 내용으로 교체 예정입니다.)
+  프로젝트 내용으로 교체 예정입니다. ※ '이음테크'는 클라이언트 정보 보호를 위한
+  가명이며 실제 상호명이 아닙니다.)
 sections:
   - image: ""
     body: |
