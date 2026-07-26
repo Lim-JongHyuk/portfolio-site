@@ -9,6 +9,9 @@ timeline: "6 weeks"
 category: "Interaction"
 industry: "헬스케어"
 order: 1
+splitSections: true
+pdfButton: true
+pdfUrl: ""
 intro: >
   피부로 고통받는 사람들의 공통적인 증상은 무엇일까? 바로 가려움이다. 가려운 부위가
   발생하면 어떤 증상인지 스트레스를 받고 '왜 갑자기 이렇게 됐는지'와 '어떻게

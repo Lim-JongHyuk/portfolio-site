@@ -4,6 +4,8 @@ summary: "일본식 선술집 콘셉트의 브랜드 아이덴티티와 사이�
 thumbnail: "/projects/furato/furato-01.jpg"
 websiteUrl: ""
 websiteButton: true
+pdfButton: true
+pdfUrl: ""
 year: "2024"
 type: "Brand Identity & Signage Design"
 client: "유즈야식당 (가명)"

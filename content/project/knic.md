@@ -4,6 +4,8 @@ summary: "ERP 컨설팅 기업을 위한 기업 웹사이트 디자인."
 thumbnail: "/projects/knic/knic-01.jpg"
 websiteUrl: ""
 websiteButton: true
+pdfButton: true
+pdfUrl: ""
 year: "2024"
 type: "Website Design & Development"
 client: "다온ERP (국내 ERP 솔루션 기업 남부지사) (가명)"

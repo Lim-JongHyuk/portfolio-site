@@ -9,6 +9,8 @@ timeline: "4 weeks"
 category: "Graphic"
 industry: "헬스케어"
 order: 4
+pdfButton: true
+pdfUrl: ""
 intro: >
   온담제약은 국내 제약 브랜드로, 해외여행·상비약 등 생활 밀착형 건강 정보를 SNS
   콘텐츠로 전달하는 프로젝트를 진행했습니다. (임시 소개 문구이며, 추후 실제

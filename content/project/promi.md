@@ -4,6 +4,8 @@ summary: "생성형 AI 아트를 위한 프롬프트 검색 플랫폼."
 thumbnail: "/projects/promi/promi-01.jpg"
 websiteUrl: ""
 websiteButton: true
+pdfButton: true
+pdfUrl: ""
 year: "2023"
 type: "Web/App Design & Development"
 client: "Personal Project"

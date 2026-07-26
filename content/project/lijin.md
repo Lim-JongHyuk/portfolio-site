@@ -4,6 +4,8 @@ summary: "피부과 전문 병원을 위한 브랜드 비주얼 및 콘텐츠 �
 thumbnail: "/projects/lijin/lijin-01.jpg"
 websiteUrl: ""
 websiteButton: true
+pdfButton: true
+pdfUrl: ""
 year: "2024"
 type: "Brand Identity & Visual Design"
 client: "소담의원 (가명)"

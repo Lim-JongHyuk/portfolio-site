@@ -9,6 +9,8 @@ timeline: "4 weeks"
 category: "Graphic"
 industry: "제조"
 order: 5
+pdfButton: true
+pdfUrl: ""
 intro: >
   한빛모빌리티는 자동차 섀시·브레이크 시스템을 다루는 모빌리티 기업입니다. 정기
   발행되는 이메일 뉴스레터의 비주얼 디자인과 메일침프(Mailchimp) 기반 코딩을

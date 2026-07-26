@@ -4,6 +4,8 @@ summary: "헬스케어 서비스를 위한 콘텐츠 일러스트레이션 디�
 thumbnail: "/projects/diavision/diavision-01.jpg"
 websiteUrl: ""
 websiteButton: true
+pdfButton: true
+pdfUrl: ""
 year: "2024"
 type: "Content & Illustration Design"
 client: "모모헬스 (가명)"

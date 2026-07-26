@@ -9,6 +9,8 @@ timeline: "6 weeks"
 category: "Website"
 industry: "테크"
 order: 8
+pdfButton: true
+pdfUrl: ""
 intro: >
   이음테크는 기술 기반 서비스를 제공하는 기업으로, 웹사이트를 통해 브랜드의
   전문성과 신뢰도를 전달하고자 했습니다. (임시 소개 문구이며, 추후 실제
