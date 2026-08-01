@@ -52,6 +52,13 @@ collections:
         }
       - { label: "Client", name: "client", widget: "string" }
       - { label: "Timeline", name: "timeline", widget: "string" }
+      - {
+          label: "Contribution",
+          name: "contribution",
+          widget: "string",
+          hint: "프로젝트 기여도입니다 (예: 100%).",
+          default: "100%",
+        }
       - label: "Category"
         name: "category"
         widget: "select"

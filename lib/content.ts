@@ -22,6 +22,7 @@ export type ProjectMeta = {
   type: string;
   client: string;
   timeline: string;
+  contribution: string;
   intro: string;
   category: string;
   industry?: string;
@@ -92,6 +93,7 @@ function toProjectMeta(slug: string, data: Record<string, any>): ProjectMeta {
     type: data.type ?? "",
     client: data.client ?? "",
     timeline: data.timeline ?? "",
+    contribution: data.contribution ?? "",
     intro: data.intro ?? "",
     category: data.category ?? "Website",
     industry: data.industry || undefined,

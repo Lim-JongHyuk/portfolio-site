@@ -10,6 +10,7 @@ year: "2024"
 type: "Brand Identity & Visual Design"
 client: "소담의원 (가명)"
 timeline: "6 weeks"
+contribution: "100%"
 category: "Graphic"
 industry: "헬스케어"
 order: 6

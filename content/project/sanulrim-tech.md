@@ -6,6 +6,7 @@ year: "2024"
 type: "Website Design & Development"
 client: "이음테크 (가명)"
 timeline: "6 weeks"
+contribution: "100%"
 category: "Website"
 industry: "테크"
 order: 8

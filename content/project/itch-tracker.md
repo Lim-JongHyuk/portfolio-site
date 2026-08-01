@@ -6,6 +6,7 @@ year: "2024"
 type: "Product Design & Development"
 client: "Personal Project"
 timeline: "6 weeks"
+contribution: "100%"
 category: "Interaction"
 industry: "헬스케어"
 order: 1

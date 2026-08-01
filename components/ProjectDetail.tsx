@@ -21,6 +21,7 @@ export default function ProjectDetail({
     { label: "Type", value: project.type },
     { label: "Client", value: project.client },
     { label: "Timeline", value: project.timeline },
+    { label: "Contribution", value: project.contribution },
   ];
 
   const visibleSections = isSplit
@@ -98,7 +99,7 @@ export default function ProjectDetail({
           </div>
         )}
 
-        <dl className="mt-10 grid grid-cols-2 gap-y-6 border-y border-line py-6 text-sm sm:grid-cols-4">
+        <dl className="mt-10 grid grid-cols-2 gap-y-6 border-y border-line py-6 text-sm sm:grid-cols-5">
           {meta.map((item) => (
             <div key={item.label}>
               <dt className="text-xs uppercase tracking-wide text-muted">

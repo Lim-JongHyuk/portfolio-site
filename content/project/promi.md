@@ -10,6 +10,7 @@ year: "2023"
 type: "Web/App Design & Development"
 client: "Personal Project"
 timeline: "8 weeks"
+contribution: "100%"
 category: "Website"
 industry: "테크"
 order: 2

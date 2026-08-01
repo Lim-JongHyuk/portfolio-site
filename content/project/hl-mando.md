@@ -6,6 +6,7 @@ year: "2024"
 type: "Email Design & Mailchimp Development"
 client: "한빛모빌리티 (Hanbit Mobility) (가명)"
 timeline: "4 weeks"
+contribution: "100%"
 category: "Graphic"
 industry: "제조"
 order: 5

@@ -10,6 +10,7 @@ year: "2024"
 type: "Website Design & Development"
 client: "다온ERP (국내 ERP 솔루션 기업 남부지사) (가명)"
 timeline: "6 weeks"
+contribution: "100%"
 category: "Website"
 industry: "테크"
 order: 9

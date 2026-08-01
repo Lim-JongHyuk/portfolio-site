@@ -10,6 +10,7 @@ year: "2024"
 type: "Brand Identity & Signage Design"
 client: "유즈야식당 (가명)"
 timeline: "5 weeks"
+contribution: "100%"
 category: "Graphic"
 industry: "F&B"
 order: 3
