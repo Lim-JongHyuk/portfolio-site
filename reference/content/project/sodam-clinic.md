@@ -1,7 +1,7 @@
 ---
 title: "소담의원 / Sodam Clinic (가명)"
 summary: "피부과 전문 병원을 위한 브랜드 비주얼 및 콘텐츠 디자인."
-thumbnail: "/projects/lijin/lijin-01.jpg"
+thumbnail: "/assets/images/project-placeholder.svg"
 websiteUrl: ""
 websiteButton: true
 pdfButton: true

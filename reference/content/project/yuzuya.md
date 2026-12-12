@@ -1,7 +1,7 @@
 ---
 title: "유즈야식당 / Yuzuya Shokudo (가명)"
 summary: "일본식 선술집 콘셉트의 브랜드 아이덴티티와 사이니지 디자인."
-thumbnail: "/projects/furato/furato-01.jpg"
+thumbnail: "/assets/images/project-placeholder.svg"
 websiteUrl: ""
 websiteButton: true
 pdfButton: true
