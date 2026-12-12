@@ -1,0 +1,458 @@
+.aphoria-page {
+  padding: 64px 40px 0;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.aphoria-back {
+  display: inline-block;
+  font-size: 13px;
+  margin-bottom: 56px;
+}
+
+.aphoria-eyebrow {
+  font-size: 11px;
+  letter-spacing: .16em;
+  line-height: 1.7;
+}
+
+.aphoria-header h1 {
+  font-family: Georgia,Times New Roman,serif;
+  font-size: clamp(64px,8vw,112px);
+  letter-spacing: -.065em;
+  line-height: 1.1;
+  margin-top: 24px;
+}
+
+.aphoria-header h1 span {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: clamp(22px,3vw,32px);
+  letter-spacing: -.04em;
+  margin-top: 20px;
+  font-weight: 400;
+}
+
+.aphoria-intro {
+  max-width: 640px;
+  line-height: 1.9;
+  margin-top: 32px;
+  color: var(--color-body);
+  word-break: keep-all;
+}
+
+.aphoria-meta {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr 1.2fr;
+  gap: 24px;
+  border-top: 1px solid var(--color-line);
+  padding: 24px 0 40px;
+  margin-top: 40px;
+  font-size: 13px;
+}
+
+.aphoria-meta dt {
+  color: var(--color-muted);
+  font-size: 10px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.aphoria-hero {
+  margin: 0;
+}
+
+.aphoria-hero img {
+  width: 100%;
+  height: auto;
+}
+
+.aphoria-hero figcaption {
+  color: var(--color-muted);
+  font-size: 11px;
+  margin-top: 12px;
+}
+
+.aphoria-contents {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  border-bottom: 1px solid var(--color-line);
+  padding: 32px 0;
+  font-size: 13px;
+}
+
+.aphoria-contents a {
+  padding: 8px 0;
+}
+
+.aphoria-contents span {
+  color: var(--color-muted);
+  margin-right: 6px;
+  font-size: 10px;
+}
+
+.aphoria-page a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.aphoria-page a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 5px;
+}
+
+.aphoria-section {
+  margin-top: 80px;
+  scroll-margin-top: 80px;
+}
+
+.aphoria-section-label {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 11px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+.aphoria-section-label>span:first-child {
+  color: var(--color-muted);
+}
+
+.aphoria-audience,.aphoria-chapters,.aphoria-philosophy,.aphoria-touchpoints {
+  padding: 48px;
+  background: #eeece6;
+  color: #111;
+}
+
+.aphoria-statement {
+  font-size: clamp(28px,4vw,46px);
+  line-height: 1.45;
+  letter-spacing: -.045em;
+  margin: 48px 0;
+  word-break: keep-all;
+}
+
+.aphoria-statement em {
+  font-style: normal;
+  color: #314550;
+}
+
+.aphoria-two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.aphoria-two-columns>div {
+  border-top: 1px solid #b9bab5;
+  padding-top: 20px;
+}
+
+.aphoria-two-columns span {
+  font-size: 11px;
+  color: #4d595d;
+}
+
+.aphoria-two-columns p {
+  font-size: 15px;
+  line-height: 1.8;
+  margin-top: 16px;
+  word-break: keep-all;
+}
+
+.aphoria-philosophy {
+  background: #111;
+  color: #fff;
+}
+
+.aphoria-naming {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin: 64px 0;
+  font-family: Georgia,serif;
+  font-size: clamp(30px,5vw,66px);
+}
+
+.aphoria-naming>span:nth-child(2) {
+  font-size: 24px;
+  color: #a2afb4;
+}
+
+.aphoria-values {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px;
+}
+
+.aphoria-values>div {
+  border-top: 1px solid #777;
+  padding-top: 20px;
+}
+
+.aphoria-values strong {
+  display: block;
+  font-family: Georgia,serif;
+  font-weight: 400;
+  font-size: 21px;
+}
+
+.aphoria-values span {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 12px;
+}
+
+.aphoria-identity {
+  background: #e6e3db;
+  color: #111;
+  padding: 48px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.aphoria-book {
+  position: relative;
+  background: #314550;
+  color: #fff;
+  aspect-ratio: 17/24;
+  overflow: hidden;
+  padding: 24px;
+  box-shadow: 6px 8px 0 #d1cec6;
+  display: flex;
+  flex-direction: column;
+}
+
+.aphoria-book .aphoria-eyebrow {
+  font-size: 7px;
+}
+
+.aphoria-wordmark {
+  font-size: clamp(32px,4.4vw,64px);
+  font-family: Georgia,serif;
+  font-style: italic;
+  letter-spacing: -.07em;
+  margin-top: 24px;
+}
+
+.aphoria-book-subtitle {
+  font-family: Georgia,serif;
+  font-size: 11px;
+}
+
+.aphoria-keys {
+  height: 44%;
+  display: flex;
+  gap: 3px;
+  align-items: flex-end;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 66px;
+}
+
+.aphoria-keys i {
+  flex: 1;
+  background: #f4f2eb;
+}
+
+.aphoria-keys i:nth-child(3n) {
+  background: #111;
+}
+
+.aphoria-composer {
+  position: absolute;
+  bottom: 18px;
+  font-family: Georgia,serif;
+  font-size: 17px;
+  line-height: 1.2;
+}
+
+.aphoria-identity-notes h3 {
+  font-size: 25px;
+  line-height: 1.6;
+  letter-spacing: -.05em;
+  margin: 24px 0;
+}
+
+.aphoria-identity-notes>p:not(.aphoria-eyebrow) {
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.aphoria-swatches {
+  display: flex;
+  gap: 12px;
+  margin: 32px 0;
+}
+
+.aphoria-swatches>div {
+  flex: 1;
+}
+
+.aphoria-swatches i {
+  display: block;
+  height: 52px;
+  border: 1px solid #ccc;
+}
+
+.aphoria-swatches span {
+  display: block;
+  font-size: 9px;
+  margin-top: 8px;
+}
+
+.aphoria-small {
+  font-size: 10px;
+  line-height: 1.8;
+  margin-top: 28px;
+}
+
+.aphoria-chapters {
+  background: #f2f0ea;
+}
+
+.aphoria-chapters>.aphoria-eyebrow {
+  margin-bottom: 28px;
+}
+
+.aphoria-chapter {
+  display: grid;
+  grid-template-columns: 32px 1fr auto;
+  align-items: center;
+  gap: 16px;
+  border-top: 1px solid #c8c7bf;
+  padding: 24px 0;
+}
+
+.aphoria-chapter-number,.aphoria-chapter>span:last-child {
+  font-size: 11px;
+  color: #45545a;
+}
+
+.aphoria-chapter h3 {
+  font-family: Georgia,serif;
+  font-size: 26px;
+}
+
+.aphoria-chapter p {
+  margin-top: 6px;
+  font-size: 12px;
+}
+
+.aphoria-touchpoints {
+  background: #314550;
+  color: #fff;
+}
+
+.aphoria-touchpoints .aphoria-statement em {
+  color: #d2dadd;
+}
+
+.aphoria-touchpoints .aphoria-values>div {
+  border-color: #879499;
+}
+
+.aphoria-copy {
+  max-width: 640px;
+  margin: 36px auto 0;
+  line-height: 1.95;
+  word-break: keep-all;
+}
+
+.aphoria-copy h2 {
+  font-size: 23px;
+  letter-spacing: -.035em;
+  margin-bottom: 24px;
+  line-height: 1.5;
+}
+
+.aphoria-footer {
+  margin-top: 88px;
+  border-top: 1px solid var(--color-line);
+  padding: 48px 0 64px;
+}
+
+.aphoria-footer p {
+  font-size: 28px;
+  line-height: 1.6;
+  letter-spacing: -.03em;
+}
+
+.aphoria-footer span {
+  display: block;
+  color: var(--color-muted);
+  font-size: 11px;
+  margin: 24px 0 40px;
+}
+
+.aphoria-footer a {
+  font-size: 14px;
+}
+
+@media (max-width:639px) {
+  .aphoria-page {
+    padding: 36px 24px 0;
+  }
+  .aphoria-back {
+    margin-bottom: 40px;
+  }
+  .aphoria-meta {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .aphoria-section {
+    margin-top: 56px;
+  }
+  .aphoria-audience,.aphoria-chapters,.aphoria-identity,.aphoria-philosophy,.aphoria-touchpoints {
+    padding: 28px 22px;
+  }
+  .aphoria-identity,.aphoria-two-columns,.aphoria-values {
+    grid-template-columns: 1fr;
+  }
+  .aphoria-statement {
+    margin: 32px 0;
+  }
+  .aphoria-naming {
+    margin: 40px 0;
+    gap: 8px;
+    font-size: 33px;
+  }
+  .aphoria-values {
+    gap: 24px;
+  }
+  .aphoria-book {
+    width: min(100%,280px);
+    margin: auto;
+  }
+  .aphoria-wordmark {
+    font-size: 56px;
+  }
+  .aphoria-chapter {
+    gap: 8px;
+    grid-template-columns: 24px 1fr auto;
+  }
+  .aphoria-chapter h3 {
+    font-size: 20px;
+  }
+  .aphoria-copy h2 {
+    font-size: 21px;
+  }
+  .aphoria-footer p {
+    font-size: 24px;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  html:has(.aphoria-page) {
+    scroll-behavior: auto;
+  }
+}

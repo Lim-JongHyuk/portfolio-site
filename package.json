@@ -1,29 +1,15 @@
 {
   "name": "portfolio-site",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "next lint"
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs --root dist --port 4173"
   },
-  "dependencies": {
-    "framer-motion": "11.3.24",
-    "gray-matter": "4.0.3",
-    "next": "14.2.35",
-    "react": "18.3.1",
-    "react-dom": "18.3.1",
-    "remark": "15.0.1",
-    "remark-html": "16.0.1"
-  },
-  "devDependencies": {
-    "@types/node": "20.14.15",
-    "@types/react": "18.3.3",
-    "@types/react-dom": "18.3.0",
-    "autoprefixer": "10.4.19",
-    "postcss": "8.4.47",
-    "tailwindcss": "3.4.7",
-    "typescript": "5.5.4"
+  "engines": {
+    "node": ">=18"
   }
 }

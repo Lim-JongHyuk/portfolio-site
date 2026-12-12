@@ -1,0 +1,54 @@
+/* Image positioning and editorial visual details. */
+.media-style-1 {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.media-style-2 {
+  height: 45%;
+}
+
+.media-style-3 {
+  height: 76%;
+}
+
+.media-style-4 {
+  height: 55%;
+}
+
+.media-style-5 {
+  height: 90%;
+}
+
+.media-style-6 {
+  height: 63%;
+}
+
+.media-style-7 {
+  height: 100%;
+}
+
+.media-style-8 {
+  height: 72%;
+}
+
+.media-style-9 {
+  height: 48%;
+}
+
+.media-style-10 {
+  background: #111111;
+}
+
+.media-style-11 {
+  background: #FFFFFF;
+}
+
+.media-style-12 {
+  background: #314550;
+}

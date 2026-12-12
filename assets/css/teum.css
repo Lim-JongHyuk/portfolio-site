@@ -1,0 +1,101 @@
+.teum-page { --teum-plum:#382a35; --teum-paper:#f3f0e8; --teum-citron:#d3db8e; --teum-line:#d6d0c6; max-width:1120px; padding:64px 40px 80px; margin:auto; }
+.teum-back { display:inline-block; font-size:13px; padding:8px 0; margin-bottom:48px; }
+.teum-page a:hover { text-decoration:underline; text-underline-offset:5px; }
+.teum-kicker { font-size:11px; letter-spacing:.12em; text-transform:uppercase; line-height:1.7; }
+.teum-header h1 { margin-top:20px; font-size:clamp(31px,3.5vw,48px); font-weight:500; line-height:1.4; letter-spacing:-.045em; }
+.teum-header h1 span { display:block; margin-bottom:14px; font-size:14px; font-weight:400; letter-spacing:0; color:var(--color-muted); }
+.teum-intro { max-width:640px; margin-top:24px; font-size:15px; line-height:1.9; color:var(--color-body); }
+.teum-meta { display:grid; grid-template-columns:1fr 1.4fr 1fr; gap:24px; margin-top:36px; padding:24px 0 32px; border-top:1px solid var(--color-line); }
+.teum-meta dt { font-size:10px; letter-spacing:.1em; color:var(--color-muted); text-transform:uppercase; }
+.teum-meta dd { margin-top:9px; font-size:12px; line-height:1.8; }
+.teum-frame { background:var(--teum-paper); color:var(--teum-plum); }
+.teum-masthead { padding:38px 42px 30px; background:var(--teum-plum); color:var(--teum-paper); }
+.teum-masthead-top,.teum-masthead-bottom { display:flex; justify-content:space-between; gap:24px; font-size:10px; letter-spacing:.08em; line-height:1.8; }
+.teum-wordmark { display:block; width:100%; height:auto; margin:48px 0; }
+.teum-photo { margin:0; }
+.teum-photo img { display:block; width:100%; height:auto; }
+.teum-photo figcaption { padding:12px 0; font-size:11px; line-height:1.8; color:var(--color-muted); }
+.teum-nav { display:flex; gap:8px 24px; flex-wrap:wrap; padding:22px 0; border-bottom:1px solid var(--color-line); }
+.teum-nav a { display:inline-block; padding:9px 0; font-size:12px; }
+.teum-nav span { color:var(--color-muted); margin-right:8px; font-size:10px; }
+.teum-section { margin-top:88px; scroll-margin-top:80px; }
+.teum-label { display:flex; justify-content:space-between; gap:24px; margin-bottom:28px; font-size:10px; letter-spacing:.12em; text-transform:uppercase; color:var(--color-muted); }
+.teum-copy { display:grid; grid-template-columns:1fr 1.15fr; gap:48px; margin-bottom:36px; }
+.teum-copy h2 { font-weight:500; font-size:clamp(24px,2.7vw,34px); line-height:1.5; letter-spacing:-.035em; text-wrap:balance; }
+.teum-copy p { font-size:14px; line-height:1.95; color:var(--color-body); }
+.teum-copy p + p { margin-top:16px; }
+.teum-position { display:grid; grid-template-columns:1.2fr 1fr; gap:40px; padding:44px; background:var(--teum-paper); color:var(--teum-plum); }
+.teum-position blockquote { font-size:clamp(28px,3vw,42px); letter-spacing:-.04em; line-height:1.55; }
+.teum-position ul { margin:0; padding:0; list-style:none; }
+.teum-position li { border-top:1px solid var(--teum-line); padding:16px 0; display:grid; grid-template-columns:90px 1fr; gap:12px; font-size:12px; line-height:1.8; }
+.teum-position li span:first-child { font-size:10px; letter-spacing:.06em; }
+.teum-identity { display:grid; grid-template-columns:1.3fr 1fr; }
+.teum-symbol-panel { min-height:300px; padding:44px; display:flex; flex-direction:column; justify-content:space-between; gap:48px; background:var(--teum-citron); color:var(--teum-plum); }
+.teum-symbol-panel svg { display:block; width:88%; max-width:350px; margin:auto; }
+.teum-panel-label { display:flex; justify-content:space-between; gap:20px; font-size:10px; letter-spacing:.08em; }
+.teum-logo-panel { background:var(--teum-plum); color:var(--teum-paper); display:flex; flex-direction:column; justify-content:space-between; padding:36px; }
+.teum-logo-panel .teum-wordmark { margin:55px 0; }
+.teum-system-note { margin-top:16px; max-width:680px; font-size:12px; line-height:1.9; color:var(--color-muted); }
+.teum-type { padding:44px; color:var(--teum-plum); background:var(--teum-paper); }
+.teum-type-top { display:flex; justify-content:space-between; gap:24px; border-bottom:1px solid var(--teum-line); padding-bottom:16px; font-size:10px; letter-spacing:.08em; }
+.teum-type-display { font-family:Georgia,'Times New Roman',serif; font-size:clamp(48px,7vw,88px); line-height:1.05; letter-spacing:-.055em; padding:42px 0; }
+.teum-type-bottom { display:grid; grid-template-columns:1fr 1fr; gap:32px; border-top:1px solid var(--teum-line); padding-top:24px; }
+.teum-type-bottom p:first-child { font-size:24px; line-height:1.5; letter-spacing:-.04em; }
+.teum-type-bottom p:last-child { font-size:12px; line-height:1.9; }
+.teum-palette { display:grid; grid-template-columns:2fr 2fr 1fr; margin-top:20px; }
+.teum-color { display:flex; min-height:170px; padding:24px; flex-direction:column; justify-content:space-between; font-size:11px; gap:28px; }
+.teum-color-plum { background:var(--teum-plum); color:var(--teum-paper); }
+.teum-color-paper { background:var(--teum-paper); color:var(--teum-plum); }
+.teum-color-citron { background:var(--teum-citron); color:var(--teum-plum); }
+.teum-color small { display:block; margin-top:8px; font-size:10px; }
+.teum-applications { display:grid; grid-template-columns:1fr 1fr; }
+.teum-poster { min-height:500px; background:var(--teum-citron); color:var(--teum-plum); padding:30px; display:flex; flex-direction:column; justify-content:space-between; gap:28px; }
+.teum-poster .teum-wordmark { margin:0; }
+.teum-poster-title { font-size:clamp(36px,4vw,60px); line-height:1.25; font-weight:400; letter-spacing:-.06em; }
+.teum-poster svg.teum-mark { width:65%; align-self:flex-end; }
+.teum-print { min-height:500px; display:flex; flex-direction:column; justify-content:center; gap:30px; align-items:center; background:#e4e0d8; color:var(--teum-plum); padding:40px 25px; }
+.teum-card { width:88%; max-width:300px; padding:24px; box-shadow:0 10px 18px #382a3510; background:var(--teum-paper); transform:rotate(-5deg); }
+.teum-card .teum-wordmark { margin:0 0 40px; }
+.teum-card p { font-size:10px; line-height:1.8; }
+.teum-card-reverse { width:88%; max-width:300px; padding:22px; background:var(--teum-plum); color:var(--teum-paper); transform:rotate(5deg); box-shadow:0 10px 18px #382a3510; }
+.teum-card-reverse .teum-mark { width:64%; margin:0 auto 22px; display:block; }
+.teum-card-reverse p { display:flex; justify-content:space-between; font-size:9px; letter-spacing:.05em; }
+.teum-editorial { margin-top:20px; display:grid; grid-template-columns:1fr 1fr; background:var(--teum-paper); color:var(--teum-plum); }
+.teum-editorial img { width:100%; height:100%; object-fit:cover; }
+.teum-editorial-copy { padding:40px 32px; display:flex; flex-direction:column; justify-content:space-between; min-height:360px; gap:36px; }
+.teum-editorial-copy p { font-size:12px; line-height:1.9; }
+.teum-editorial-copy h3 { font-family:Georgia,'Times New Roman',serif; font-size:clamp(38px,4vw,56px); line-height:1.05; letter-spacing:-.05em; }
+.teum-deliverables { display:grid; grid-template-columns:repeat(3,1fr); padding-block:24px; border-block:1px solid var(--color-line); gap:24px; }
+.teum-deliverables h3 { font-size:14px; font-weight:500; margin-bottom:12px; }
+.teum-deliverables p { font-size:12px; line-height:1.9; color:var(--color-body); }
+.teum-disclosure { margin-top:28px; font-size:12px; line-height:1.9; color:var(--color-muted); }
+.teum-footer { display:flex; flex-wrap:wrap; justify-content:space-between; gap:24px; border-top:1px solid var(--color-line); margin-top:64px; padding-top:28px; font-size:13px; }
+@media(max-width:767px) {
+ .teum-page { padding:40px 24px 64px; }
+ .teum-back { margin-bottom:32px; }
+ .teum-meta { grid-template-columns:1fr 1fr; gap:24px 18px; }
+ .teum-meta>div:last-child { grid-column:1 / -1; }
+ .teum-masthead { padding:24px; }
+ .teum-masthead-top,.teum-masthead-bottom { font-size:8px; gap:12px; }
+ .teum-wordmark { margin:36px 0; }
+ .teum-section { margin-top:64px; }
+ .teum-copy { grid-template-columns:1fr; gap:20px; margin-bottom:28px; }
+ .teum-position { grid-template-columns:1fr; gap:28px; padding:28px; }
+ .teum-identity { grid-template-columns:1fr; }
+ .teum-symbol-panel { min-height:260px; padding:28px; }
+ .teum-logo-panel { min-height:220px; padding:28px; }
+ .teum-logo-panel .teum-wordmark { margin:38px 0; }
+ .teum-type { padding:28px; }
+ .teum-type-display { padding:32px 0; }
+ .teum-type-bottom { grid-template-columns:1fr; gap:20px; }
+ .teum-palette { grid-template-columns:1fr 1fr; }
+ .teum-color { min-height:150px; padding:20px; }
+ .teum-color:last-child { grid-column:1 / -1; min-height:115px; }
+ .teum-applications { grid-template-columns:1fr; }
+ .teum-poster { min-height:490px; }
+ .teum-print { min-height:420px; }
+ .teum-editorial { grid-template-columns:1fr; }
+ .teum-editorial img { aspect-ratio:4/3; }
+ .teum-editorial-copy { min-height:320px; padding:30px; }
+ .teum-deliverables { grid-template-columns:1fr; gap:28px; }
+}
