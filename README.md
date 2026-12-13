@@ -1,4 +1,4 @@
-# Jonghyuk Lim — Portfolio
+# 임땡땡 — Portfolio
 
 HTML·CSS·JavaScript로 구성된 정적 포트폴리오입니다. Next.js, React, TypeScript, Tailwind 설치나 빌드가 필요하지 않습니다. 페이지 내용은 각 HTML 파일에 들어 있으며 JavaScript는 메뉴·테마·필터 등 동작만 담당합니다.
 
